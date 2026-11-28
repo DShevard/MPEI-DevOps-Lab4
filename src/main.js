@@ -199,6 +199,13 @@ $("search-form").addEventListener("submit", (event) => {
     run(loadWords);
 });
 
+$("reset-search").addEventListener("click", () => {
+    run(async () => {
+        $("search").value = "";
+        await loadWords();
+    });
+});
+
 $("add-example").addEventListener("click", () => {
     if (!busy) addExample();
 });

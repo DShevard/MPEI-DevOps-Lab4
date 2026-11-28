@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Diccionario ES — RU</title>
 </head>
+
 <body>
     <header>
         <h1>Diccionario</h1>
@@ -18,8 +20,7 @@
             <form id="connection-form">
                 <label for="server-url">Адрес Backend</label>
                 <div class="row">
-                    <input id="server-url" type="url"
-                           value="http://localhost:8000" required>
+                    <input id="server-url" type="url" value="http://localhost:8000" required>
                     <button type="submit">Подключиться</button>
                 </div>
             </form>
@@ -31,10 +32,11 @@
             <h2>Словарь</h2>
 
             <form id="search-form" class="row">
-                <input id="search" type="search"
-                       placeholder="Слово или перевод"
-                       aria-label="Поиск слова">
+                <input id="search" type="search" placeholder="Слово или перевод" aria-label="Поиск слова">
                 <button type="submit">Найти</button>
+                <button id="reset-search" type="button" class="secondary">
+                    Сбросить
+                </button>
             </form>
 
             <div id="words"></div>
@@ -57,15 +59,13 @@
 
                 <div id="examples"></div>
 
-                <button id="add-example" type="button"
-                        class="secondary">
+                <button id="add-example" type="button" class="secondary">
                     Добавить пример
                 </button>
 
                 <div class="row">
                     <button type="submit">Сохранить</button>
-                    <button id="cancel-edit" type="button"
-                            class="secondary">
+                    <button id="cancel-edit" type="button" class="secondary">
                         Отмена
                     </button>
                 </div>
@@ -75,4 +75,5 @@
 
     <script type="module" src="/src/main.js"></script>
 </body>
+
 </html>
