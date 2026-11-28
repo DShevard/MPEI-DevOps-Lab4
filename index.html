@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Diccionario ES — RU</title>
+</head>
+<body>
+    <header>
+        <h1>Diccionario</h1>
+        <p>Испанско-русский словарь</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Подключение к серверу</h2>
+
+            <form id="connection-form">
+                <label for="server-url">Адрес Backend</label>
+                <div class="row">
+                    <input id="server-url" type="url"
+                           value="http://localhost:8000" required>
+                    <button type="submit">Подключиться</button>
+                </div>
+            </form>
+
+            <p id="status" role="status"></p>
+        </section>
+
+        <section>
+            <h2>Словарь</h2>
+
+            <form id="search-form" class="row">
+                <input id="search" type="search"
+                       placeholder="Слово или перевод"
+                       aria-label="Поиск слова">
+                <button type="submit">Найти</button>
+            </form>
+
+            <div id="words"></div>
+        </section>
+
+        <section id="editor">
+            <h2 id="editor-title">Добавить слово</h2>
+
+            <form id="word-form">
+                <label for="word">Испанское слово</label>
+                <input id="word" required maxlength="200">
+
+                <label for="translation">Перевод</label>
+                <input id="translation" required>
+
+                <label for="part-of-speech">Часть речи</label>
+                <input id="part-of-speech" required>
+
+                <h3>Примеры употребления</h3>
+
+                <div id="examples"></div>
+
+                <button id="add-example" type="button"
+                        class="secondary">
+                    Добавить пример
+                </button>
+
+                <div class="row">
+                    <button type="submit">Сохранить</button>
+                    <button id="cancel-edit" type="button"
+                            class="secondary">
+                        Отмена
+                    </button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

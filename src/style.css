@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f5f4;
+    color: #20332f;
+}
+
+header {
+    background: #183632;
+    color: white;
+    padding: 30px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+main {
+    max-width: 850px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+section {
+    background: white;
+    border: 1px solid #dce3df;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 12px;
+}
+
+input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #bbc9c3;
+    border-radius: 6px;
+    font: inherit;
+}
+
+button {
+    border: none;
+    border-radius: 6px;
+    background: #183632;
+    color: white;
+    padding: 12px 16px;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.row input {
+    flex: 1;
+}
+
+.secondary {
+    background: #e8eeeb;
+    color: #183632;
+}
+
+.danger {
+    background: #fce8e8;
+    color: #a12626;
+}
+
+.word-card {
+    border: 1px solid #dce3df;
+    border-radius: 8px;
+    margin-top: 16px;
+    padding: 18px;
+}
+
+.word-card h3 {
+    font-size: 25px;
+    margin: 0;
+}
+
+.translation {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.muted {
+    color: #687770;
+}
+
+.example,
+.example-form {
+    background: #f1f5f3;
+    border-radius: 6px;
+    padding: 12px;
+    margin: 12px 0;
+}
+
+.example p {
+    margin: 5px 0;
+}
+
+.example-form input {
+    margin-bottom: 8px;
+}
+
+.success {
+    color: #28754b;
+}
+
+.error {
+    color: #b42318;
+}
+
+@media (max-width: 600px) {
+    .row {
+        flex-wrap: wrap;
+    }
+
+    .row input {
+        flex-basis: 100%;
+    }
+}
